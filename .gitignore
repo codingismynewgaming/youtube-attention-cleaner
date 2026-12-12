@@ -6,6 +6,8 @@
 !.github/
 !.github/ISSUE_TEMPLATE/
 !.github/ISSUE_TEMPLATE/*.yml
+!.github/workflows/
+!.github/workflows/*.yml
 !app-files/
 !app-files/**
 app-files/firefox/.amo-upload-uuid
